@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 - Python 3.8+ with Pillow and NumPy (for `degrade.py`)
